@@ -1,0 +1,26 @@
+# Grayscale Green: black, white and grays; green is the only color.
+# ANSI slots that would be red/yellow/blue/magenta/cyan map to grays or green tints,
+# so errors stand out by brightness (bright white) instead of hue.
+background = #0b0b0b
+foreground = #d4d4d4
+cursor-color = #4ade80
+cursor-text = #0b0b0b
+selection-background = #1c3a27
+selection-foreground = #f0fdf4
+
+palette = 0=#171717
+palette = 1=#f5f5f5
+palette = 2=#4ade80
+palette = 3=#bbf7d0
+palette = 4=#a3a3a3
+palette = 5=#cfcfcf
+palette = 6=#86efac
+palette = 7=#d4d4d4
+palette = 8=#525252
+palette = 9=#ffffff
+palette = 10=#86efac
+palette = 11=#dcfce7
+palette = 12=#bdbdbd
+palette = 13=#e5e5e5
+palette = 14=#bbf7d0
+palette = 15=#fafafa
